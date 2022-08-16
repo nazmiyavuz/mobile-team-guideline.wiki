@@ -1,5 +1,5 @@
-# App Turchia Consumer iOS
-Welcome to app Turchia Consumer, aka **Millipiyango**. This is a native iOS app written in Swift with MVVM architecture.
+# Our Project iOS
+Welcome to Non odio euismod lacinia at quis risus sed.
 
 ## Setup :nerd_face:
 
