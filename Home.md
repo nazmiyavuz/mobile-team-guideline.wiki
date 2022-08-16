@@ -1,9 +1,57 @@
-# Mobile Team Guideline
+# App Turchia Consumer iOS
+Welcome to app Turchia Consumer, aka **Millipiyango**. This is a native iOS app written in Swift with MVVM architecture.
 
-1. [Git Flow](https://github.com/nazmiyavuz/mobile-team-guideline/blob/develop/GitFlow.md)
+## Setup :nerd_face:
 
-2. [iOS Guideline](https://github.com/nazmiyavuz/mobile-team-guideline/blob/develop/iOS/iOSGuideline.md)
+### Base
+Make sure to have the latest Xcode installed on your pc.
 
-3. [Android GuideLine](https://github.com/nazmiyavuz/mobile-team-guideline/blob/develop/Android/AndroidGuideline.md)
+This framework is used to open game bundles inside the app.
 
-4. [React Native Guideline](https://github.com/nazmiyavuz/mobile-team-guideline/blob/develop/ReactNative/ReactNativeGuideline.md)
+### Some Framework
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
+
+### Fastlane and certificates
+In order to build the app properly, you need certificates. You have to:
+1. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
+2. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
+3. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
+
+``` bash
+fastlane match development ....................
+fastlane match development ....................
+fastlane match development ....................
+
+fastlane match development ....................
+fastlane match development ....................
+fastlane match development ....................
+
+```
+
+Never forget the `--readonly`, as you only need to get certificates, not generate them!
+
+#### [OPTIONAL] How to regenerate certificates to add new devices
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
+
+``` bash
+fastlane match development ....................
+fastlane match development ....................
+fastlane match development ....................
+
+fastlane match development ....................
+fastlane match development ....................
+fastlane match development ....................
+
+```
+
+## Games:
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.:
+1. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
+2. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
+3. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non odio euismod lacinia at quis risus sed.
